@@ -1,4 +1,4 @@
-﻿# FAQ / Troubleshooting
+# FAQ / Troubleshooting
 
 ## Which Zig version do I need?
 

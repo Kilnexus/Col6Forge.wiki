@@ -1,4 +1,4 @@
-﻿# Performance Tooling
+# Performance Tooling
 
 Col6Forge ships a small performance harness so pipeline changes can be measured instead of guessed.
 

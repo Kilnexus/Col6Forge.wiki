@@ -1,4 +1,4 @@
-﻿# Module Interfaces (`.c6mod`) and Multi-File Builds
+# Module Interfaces (`.c6mod`) and Multi-File Builds
 
 Col6Forge compiles one program unit at a time, so modules are shared between separate
 compilations through a small interface file per module, `defs.c6mod`, written by the producer and
